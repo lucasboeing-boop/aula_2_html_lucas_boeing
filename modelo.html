@@ -15,6 +15,50 @@
         font-family: system-ui, arial, sans-serif;
         line-height: 1.5;
       }
+      .container{
+        width: 900px;
+        margin: 0 auto;
+        padding: 16px;
+      }
+      .box{
+        background: rgba(0, 0, 0, 0.75);
+        border: 1px solid rgba(240, 240, 255, 0.30);
+        border-radius: 12px;
+        padding: 14px;
+        margin-bottom: 12px;
+      }
+      h1,h2 {
+        color: rgb(255, 221, 0);
+        margin: 0, 0, 8px;
+      }
+      .header-interno p {
+        margin: 0;
+        color: #d1d5db;
+      }
+      p {
+        color: aqua;
+      }
+      #apresentacao {
+          border-left: 8px solid rgba(255, 221, 0, 0.7);
+          border-bottom: 8px solid rgba(255, 221, 0, 0.7);
+      }
+      .nav {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        gap: 10px;
+        flex-wrap: nowrap;
+      }
+      .nav-link {
+        display: inline-block;
+        text-decoration: none;
+        color: black;
+        background-color: rgb(255, 221, 0);
+        padding: 8px 10px;
+        border-radius: 10px;
+        font-weight: 700;
+      }
     </style>
   </head>
   <body id="topo">
@@ -37,24 +81,23 @@
       </nav>
 
       <main id="conteudo">
-        <div class="row" id="linha-1">
-          <section class="box-panel" id="apresentacao"> 
+       
+          <section class="box" id="apresentacao"> 
             <h2> Quem é o Batman?</h2>
             <p> 
               Batman (Bruce Wayne) é um cara muito do doido que faz justiça com as proprias mãos em gotham. Sem poderes, usando <strong>equipamentos</strong> e <em>inteligencia.</em> 
             </p>
             <p> Nas tirinhas e desenhos Gotham é representada como <strong>A cidade mais perigosa do mundo</strong>, apresentando problemas reais como: Desigualdade social, corrupção e violência urbana. As histórias mostram falhas do mundo real que esses problemas causam nas pessoas no dia a dia.</p>
           </section>
-        </div>
+      
         <section class="box" id="galeria">
           <div class="gallery" id="galeria-imagens">
-            <img class="bat_img" src="bat1.jfif" alt="Batman lego" width="220" height="120">
+            <img class="bat_img" src="bat1.jfif" alt="Batman lego" width="220" height="120"> br
             <img class="bat_img1" src="bat2.jfif" alt="Batman original" width="220" height="120">
             <img class="bat_img2" src="bat3.jfif" alt="Batman absoluto" width="220" height="120">
           </div>
         </section>
       </main>
-    
 
     <footer class="box" id="rodape">
       <p class="texto-rodape">
